@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CA Ritesh Bajoria - Finance, Tax, GST, Accounting, Loan and Business Advisory Services">
+<title>CA Ritesh Bajoria | Shreem Finance</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#1d2939;background:#f6fafc;line-height:1.6}
+a{text-decoration:none}
+.container{width:92%;max-width:1120px;margin:auto}
+header{position:sticky;top:0;z-index:1000;background:linear-gradient(135deg,#063b66,#087b63);color:#fff;box-shadow:0 3px 15px #0002}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:21px;font-weight:800}.logo small{display:block;font-size:11px;font-weight:400;opacity:.85}
+nav{display:flex;gap:24px}nav a{color:#fff;font-weight:600;font-size:15px}nav a:hover{color:#b8f5ce}
+.menu{display:none;background:none;border:1px solid #fff8;color:#fff;border-radius:6px;font-size:22px;padding:5px 9px}
+.hero{padding:85px 0;background:linear-gradient(135deg,#e9f7ff,#fff 55%,#eafff2)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+.badge{display:inline-block;padding:7px 14px;border-radius:30px;background:#dcf6e7;color:#087548;font-weight:700;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.05;color:#063b66;margin-bottom:18px}
+h1 span{color:#087b63}
+.hero p{font-size:19px;color:#566575;max-width:680px;margin-bottom:28px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 21px;border-radius:7px;font-weight:700;border:2px solid transparent;cursor:pointer}
+.primary{background:#087b63;color:#fff}.primary:hover{background:#065e4c}
+.secondary{background:#063b66;color:#fff}
+.outline{border-color:#087b63;color:#063b66;background:#fff}
+.profile{background:#fff;padding:32px;border-radius:18px;box-shadow:0 15px 45px #063b6620;border:1px solid #dbe8ef}
+.initials{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#063b66,#087b63);color:#fff;font-size:30px;font-weight:800;margin-bottom:18px}
+.profile h2{color:#063b66}.profile p{font-size:15px;margin:3px 0 18px}
+.quick{display:grid;gap:10px}.quick div{background:#f1f7fa;padding:10px 12px;border-radius:7px;font-size:14px}
+section{padding:75px 0}
+.title{text-align:center;margin-bottom:40px}.title h2{font-size:35px;color:#063b66}.title p{color:#687789}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.box{background:#fff;padding:30px;border-radius:14px;border:1px solid #dfebf2;box-shadow:0 7px 25px #00000008}
+.box h3{color:#063b66;margin-bottom:12px;font-size:22px}.box p{color:#5f6e7d;margin-bottom:11px}
+.ticks{list-style:none}.ticks li{padding-left:25px;margin:10px 0;position:relative}.ticks li:before{content:"✓";position:absolute;left:0;color:#087b63;font-weight:bold}
+.services{background:#eef7fb}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}
+.card{background:#fff;padding:27px;border-radius:13px;border:1px solid #dfeaf1;box-shadow:0 6px 20px #063b6610}
+.icon{width:50px;height:50px;border-radius:10px;background:#e2f5eb;color:#087548;display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:15px}
+.card h3{color:#063b66;margin-bottom:7px}.card p{color:#667586;font-size:15px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.why .box{text-align:center}.why strong{display:block;color:#063b66;font-size:18px;margin-bottom:5px}
+.cta{background:linear-gradient(135deg,#063b66,#087b63);color:#fff;text-align:center}.cta h2{font-size:35px;margin-bottom:8px}.cta p{margin-bottom:22px;opacity:.9}
+.contact{background:#f4f9fb}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px}
+.contact-row{padding:14px 0;border-bottom:1px solid #e4edf2}.contact-row:last-child{border:0}.contact-row b{display:block;color:#063b66}.contact-row span,.contact-row a{color:#667586}
+form{display:grid;gap:13px}input,textarea{width:100%;padding:13px;border:1px solid #cbd8e0;border-radius:7px;font:inherit}textarea{min-height:125px;resize:vertical}
+#fallback{display:none;margin-top:18px;padding:18px;background:#fff8e5;border:1px solid #edd38b;border-radius:10px}
+#fallback textarea{background:#fff;min-height:130px;margin:10px 0}
+footer{background:#062d4d;color:#d9e8f2;text-align:center;padding:28px 0;font-size:14px}
+.whatsapp{position:fixed;right:20px;bottom:20px;width:57px;height:57px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:27px;box-shadow:0 5px 18px #0004;z-index:1100}
+@media(max-width:850px){
+ nav{display:none;position:absolute;top:72px;left:0;right:0;background:#063b66;padding:18px 5%;flex-direction:column;gap:14px}
+ nav.open{display:flex}.menu{display:block}.hero-grid,.grid2,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){.cards,.why{grid-template-columns:1fr}.hero{padding:60px 0}section{padding:55px 0}.buttons .btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="#home" class="logo">CA Ritesh Bajoria<small>Shreem Finance | Finance & Professional Advisory</small></a>
+<button class="menu" onclick="toggleMenu()">☰</button>
+<nav id="nav">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#about" onclick="closeMenu()">About</a>
+<a href="#services" onclick="closeMenu()">Services</a>
+<a href="#why" onclick="closeMenu()">Why Us</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div>
+<span class="badge">PROFESSIONAL FINANCE & ADVISORY</span>
+<h1>Smart Finance.<br><span>Better Decisions.</span></h1>
+<p>Professional financial, taxation, GST, accounting, loan and business advisory services with a practical, transparent and client-focused approach.</p>
+<div class="buttons">
+<a class="btn primary" href="#contact">Get in Touch</a>
+<a class="btn secondary" href="#services">Our Services</a>
+<a class="btn outline" href="tel:+919450544891">Call Now</a>
+</div>
+</div>
+<div class="profile">
+<div class="initials">RB</div>
+<h2>CA Ritesh Bajoria</h2>
+<p>Chartered Accountant | Finance & Advisory</p>
+<div class="quick">
+<div>✓ Income Tax & GST</div>
+<div>✓ Accounting & Audit</div>
+<div>✓ Loan & Financial Advisory</div>
+<div>✓ Business & Project Finance</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<div class="title"><h2>About Us</h2><p>Professional advice for individuals, professionals and businesses.</p></div>
+<div class="grid2">
+<div class="box">
+<h3>CA Ritesh Bajoria</h3>
+<p>As a Chartered Accountant, I provide professional support in taxation, accounting, compliance, finance and business-related financial decisions.</p>
+<p>Our objective is to understand the client's requirement, explain the available options clearly and provide practical professional guidance.</p>
+</div>
+<div class="box">
+<h3>Our Approach</h3>
+<ul class="ticks">
+<li>Understand your financial requirement</li>
+<li>Analyse available options</li>
+<li>Explain financial and tax implications</li>
+<li>Focus on compliant and practical solutions</li>
+<li>Provide continuing professional support</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+<div class="title"><h2>Our Services</h2><p>Comprehensive professional services tailored to your requirements.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">₹</div><h3>Finance & Loan Advisory</h3><p>Guidance regarding business finance, loans, working capital and funding options.</p></div>
+<div class="card"><div class="icon">IT</div><h3>Income Tax</h3><p>Return preparation, tax planning, notices, assessments and tax compliance support.</p></div>
+<div class="card"><div class="icon">GST</div><h3>GST Services</h3><p>GST registration, returns, reconciliation, compliance and advisory services.</p></div>
+<div class="card"><div class="icon">A</div><h3>Accounting</h3><p>Bookkeeping, accounting review, financial statements and reporting support.</p></div>
+<div class="card"><div class="icon">✓</div><h3>Audit & Compliance</h3><p>Professional audit and statutory/compliance assistance for businesses and organisations.</p></div>
+<div class="card"><div class="icon">B</div><h3>Business Advisory</h3><p>Business planning, financial analysis, project finance and strategic financial support.</p></div>
+</div>
+</div>
+</section>
+
+<section id="why">
+<div class="container">
+<div class="title"><h2>Why Choose Us?</h2><p>Clarity, compliance and practical financial solutions.</p></div>
+<div class="why">
+<div class="box"><strong>Professional</strong><span>Qualified accounting and financial guidance.</span></div>
+<div class="box"><strong>Transparent</strong><span>Clear communication and straightforward advice.</span></div>
+<div class="box"><strong>Practical</strong><span>Solutions focused on real requirements.</span></div>
+<div class="box"><strong>Client Focused</strong><span>Advice tailored to your specific needs.</span></div>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<h2>Need Help With Finance or Tax?</h2>
+<p>Let us discuss your requirement and identify an appropriate professional solution.</p>
+<div class="buttons" style="justify-content:center">
+<a class="btn primary" href="#contact">Send an Enquiry</a>
+<a class="btn outline" style="color:#fff;border-color:#fff;background:transparent" href="tel:+919450544891">Call Us</a>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<div class="title"><h2>Contact Us</h2><p>Send your requirement and contact us directly.</p></div>
+<div class="contact-grid">
+<div class="box">
+<h3>Get in Touch</h3>
+<div class="contact-row"><b>Contact Person</b><span>CA Ritesh Bajoria</span></div>
+<div class="contact-row"><b>Phone / WhatsApp</b><a href="tel:+919450544891">+91 94505 44891</a></div>
+<div class="contact-row"><b>Email</b><a href="mailto:GarvBajoria@gmail.com">GarvBajoria@gmail.com</a></div>
+<div class="contact-row"><b>Location</b><span>Uttar Pradesh, India</span></div>
+</div>
+
+<div class="box">
+<h3>Send an Enquiry</h3>
+<form id="enquiryForm" onsubmit="sendWhatsApp(event)">
+<input id="name" type="text" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Mobile Number" required>
+<input id="email" type="email" placeholder="Email Address">
+<textarea id="message" placeholder="Tell us about your requirement" required></textarea>
+<button class="btn primary" type="submit">Send Enquiry on WhatsApp</button>
+</form>
+
+<div id="fallback">
+<strong>WhatsApp could not be opened.</strong>
+<p>Your enquiry has been prepared below. You can copy it and send it manually to <strong>+91 94505 44891</strong>.</p>
+<textarea id="fallbackText" readonly></textarea>
+<div class="buttons">
+<button type="button" class="btn primary" onclick="copyEnquiry()">Copy Enquiry</button>
+<a class="btn secondary" href="tel:+919450544891">Call Us</a>
+</div>
+<p id="copyStatus" style="font-size:13px;margin-top:8px"></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/919450544891" aria-label="WhatsApp">☏</a>
+
+<footer>
+<p><strong>CA Ritesh Bajoria | Shreem Finance</strong></p>
+<p>© <span id="year"></span> All Rights Reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){document.getElementById("nav").classList.toggle("open")}
+function closeMenu(){document.getElementById("nav").classList.remove("open")}
+
+function sendWhatsApp(event){
+ event.preventDefault();
+
+ const name=document.getElementById("name").value.trim();
+ const phone=document.getElementById("phone").value.trim();
+ const email=document.getElementById("email").value.trim();
+ const requirement=document.getElementById("message").value.trim();
+
+ if(!name||!phone||!requirement){
+   alert("Please fill in your Name, Mobile Number and Requirement.");
+   return;
+ }
+
+ const text="New Website Enquiry\n\n"+
+   "Name: "+name+"\n"+
+   "Mobile: "+phone+"\n"+
+   "Email: "+(email||"Not provided")+"\n"+
+   "Requirement: "+requirement;
+
+ document.getElementById("fallbackText").value=text;
+
+ const url="https://wa.me/919450544891?text="+encodeURIComponent(text);
+
+ // On Android, try WhatsApp first. If the page remains open,
+ // show the fallback so the enquiry is never lost.
+ window.location.href=url;
+
+ setTimeout(function(){
+   document.getElementById("fallback").style.display="block";
+ },1800);
+}
+
+function copyEnquiry(){
+ const box=document.getElementById("fallbackText");
+ const status=document.getElementById("copyStatus");
+ if(navigator.clipboard && window.isSecureContext){
+   navigator.clipboard.writeText(box.value).then(function(){
+     status.textContent="Copied. Open WhatsApp and send the enquiry to +91 94505 44891.";
+   }).catch(function(){manualCopy(box,status)});
+ }else{
+   manualCopy(box,status);
+ }
+}
+function manualCopy(box,status){
+ box.focus();box.select();
+ try{
+   document.execCommand("copy");
+   status.textContent="Copied. Open WhatsApp and send the enquiry to +91 94505 44891.";
+ }catch(e){
+   status.textContent="Please select and copy the enquiry manually.";
+ }
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
